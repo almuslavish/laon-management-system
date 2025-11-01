@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Loan App</title>
+
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: blue;
+            font-family: roboto, arial;
+        }
+        
+        .container {
+            width: 300px;
+            height: 450px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 12px;
+        }
+        
+        .app {
+            text-align: center;
+        }
+        
+        .img {
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 0px;
+        }
+        
+        .image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 10px;
+            text-decoration: none;
+            color: white;
+            background-color: blue;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            border-radius: 100px;
+        }
+        
+        .bottom-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+        
+        .dia {
+            margin-bottom: 5px;
+            font-weight: 500;
+            font-size: 16px;
+        }
+        
+        .input {
+            width: 250px;
+            height: 20px;
+            border-radius: 8px;
+            border: 2px solid blue;
+            border: 2px solid whitesmoke;
+            background: whitesmoke;
+            font-family: roboto, arial;
+            padding-left: 15px;
+        }
+        
+        .input::placeholder {
+            font-family: roboto, arial;
+            font-weight: 600;
+            color: black;
+        }
+        
+        .inpu {
+            width: 250px;
+            height: 20px;
+            border-radius: 8px;
+            border: 2px solid blue;
+            border: 2px solid whitesmoke;
+            background: whitesmoke;
+            padding-left: 15px;
+        }
+        
+        .inpu::placeholder {
+            font-family: roboto, arial;
+            font-weight: 600;
+            color: black;
+            font-size: 20px;
+        }
+        
+        .opt {
+            text-align: center;
+            font-size: 12px;
+        }
+        
+        .tri {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 16px;
+            text-decoration: none;
+            color: blue;
+            font-size: 14px;
+        }
+        
+        .reg {
+            padding-top: 10px;
+            text-decoration: none;
+            color: blue;
+            font-size: 12px;
+        }
+        
+        .user {
+            height: 20px;
+        }
+        
+        .mino {
+            font-family: 'Times New Roman', Times, serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="content">
+            <div class="image">
+                <img class="img" src="warehouse.png">
+            </div>
+
+            <div class="mino">
+                <h2 class="app">Appllicant Login</h2>
+                <p class="dia">Access your loan application dashboard</p>
+
+                <p class="dia">Username</p>
+                <input type="email" class="input" placeholder="exampl@gmail.com">
+
+                <p>Password</p>
+                <input type="password" class="inpu" placeholder="******">
+
+                <a onclick="alert('you have sucessful login')" class="btn" href="dash.html">Login</a>
+
+                <div class="bottom-section">
+                    <p class="opt">Dont't have account? <a class="reg" href="reg.html"> Register Here</a><br>
+                </div>
+                <a class="tri" href="index.html">Back to Home</a>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+</body>
+
+</html>

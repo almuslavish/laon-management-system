@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>welcome page</title>
+
+    <style>
+        body {
+            background: blue;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            width: 700px;
+            height: 300px;
+            background: whitesmoke;
+            border-radius: 18px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+        }
+        
+        .left-section {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: blue;
+            color: white;
+            width: 350px;
+            height: 255px;
+            border-top-left-radius: 12px;
+        }
+        
+        .tree {
+            margin-left: 40px;
+            line-height: 22px;
+            font-size: 16px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        
+        .img {
+            height: 90px;
+            width: 90px;
+            margin-left: 120px;
+            margin-top: 10px;
+            background: white;
+            border-radius: 10px 30px;
+        }
+        
+        .right-section {
+            font-family: roboto, arial;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-left: 40px;
+            line-height: 25px;
+            margin-bottom: 15px;
+        }
+        
+        .form {
+            text-align: center;
+            margin-right: 30px;
+        }
+        
+        .link {
+            font-size: 18px;
+            color: black;
+            text-decoration: none;
+            background: white;
+            border: 1px solid #000;
+            padding-left: 50px;
+            padding-right: 50px;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            border-radius: 50px;
+            margin-bottom: 5px;
+        }
+        
+        .links {
+            font-size: 18px;
+            color: white;
+            text-decoration: none;
+            background: blue;
+            padding-top: 5px;
+            padding-right: 53px;
+            padding-left: 50px;
+            padding-bottom: 5px;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left-section">
+            <img class="img" src="warehouse.png">
+            <h3 class="tree">Loan Management System</h3>
+            <p class="tree">A smart, automated platform for managing loan requests, approvals, and credit evoluations efficiently</p>
+        </div>
+
+
+        <div class="right-section">
+            <div class="form">
+                <h2>Welcome!</h2>
+
+                <p>Please choose your portal</p>
+                <p><a class="link" href="loan.html">Applicant Login</a></p>
+
+                <p><a class="links" href="reg.html">Create Account</a></p>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+
+</html>
